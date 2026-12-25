@@ -1,0 +1,921 @@
+{
+  "schemaVersion": 1,
+  "id": "primi-100",
+  "title": "I primi 100",
+  "language": "zh-Hans",
+  "glossLanguage": "it",
+  "families": [
+    {
+      "id": "persone",
+      "label": "persone e relazioni",
+      "forms": [
+        "人",
+        "亻"
+      ]
+    },
+    {
+      "id": "bocca",
+      "label": "bocca, voce e parole",
+      "forms": [
+        "口"
+      ]
+    },
+    {
+      "id": "acqua",
+      "label": "acqua e liquidi",
+      "forms": [
+        "氵"
+      ]
+    },
+    {
+      "id": "legno",
+      "label": "alberi, legno e oggetti",
+      "forms": [
+        "木"
+      ]
+    },
+    {
+      "id": "famiglia",
+      "label": "donna e famiglia",
+      "forms": [
+        "女"
+      ]
+    },
+    {
+      "id": "mani",
+      "label": "mani e azioni",
+      "forms": [
+        "扌",
+        "手"
+      ]
+    },
+    {
+      "id": "sole",
+      "label": "sole e tempo",
+      "forms": [
+        "日"
+      ]
+    },
+    {
+      "id": "piante",
+      "label": "piante e natura",
+      "forms": [
+        "艹"
+      ]
+    },
+    {
+      "id": "cuore",
+      "label": "cuore e stati d’animo",
+      "forms": [
+        "心",
+        "忄"
+      ]
+    },
+    {
+      "id": "riparo",
+      "label": "casa e luoghi riparati",
+      "forms": [
+        "宀"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "U+4EBA",
+      "glyph": "人",
+      "familyId": "persone",
+      "meanings": [
+        "persona"
+      ]
+    },
+    {
+      "id": "U+4F60",
+      "glyph": "你",
+      "familyId": "persone",
+      "meanings": [
+        "tu"
+      ]
+    },
+    {
+      "id": "U+4ED6",
+      "glyph": "他",
+      "familyId": "persone",
+      "meanings": [
+        "lui"
+      ]
+    },
+    {
+      "id": "U+4EEC",
+      "glyph": "们",
+      "familyId": "persone",
+      "meanings": [
+        "plurale delle persone"
+      ]
+    },
+    {
+      "id": "U+4F11",
+      "glyph": "休",
+      "familyId": "persone",
+      "meanings": [
+        "riposare"
+      ]
+    },
+    {
+      "id": "U+4F4F",
+      "glyph": "住",
+      "familyId": "persone",
+      "meanings": [
+        "abitare"
+      ]
+    },
+    {
+      "id": "U+4F53",
+      "glyph": "体",
+      "familyId": "persone",
+      "meanings": [
+        "corpo"
+      ]
+    },
+    {
+      "id": "U+4F5C",
+      "glyph": "作",
+      "familyId": "persone",
+      "meanings": [
+        "fare",
+        "lavoro"
+      ]
+    },
+    {
+      "id": "U+4FE1",
+      "glyph": "信",
+      "familyId": "persone",
+      "meanings": [
+        "lettera",
+        "fiducia"
+      ]
+    },
+    {
+      "id": "U+4EE3",
+      "glyph": "代",
+      "familyId": "persone",
+      "meanings": [
+        "generazione",
+        "sostituire"
+      ]
+    },
+    {
+      "id": "U+53E3",
+      "glyph": "口",
+      "familyId": "bocca",
+      "meanings": [
+        "bocca"
+      ]
+    },
+    {
+      "id": "U+5403",
+      "glyph": "吃",
+      "familyId": "bocca",
+      "meanings": [
+        "mangiare"
+      ]
+    },
+    {
+      "id": "U+559D",
+      "glyph": "喝",
+      "familyId": "bocca",
+      "meanings": [
+        "bere"
+      ]
+    },
+    {
+      "id": "U+53EB",
+      "glyph": "叫",
+      "familyId": "bocca",
+      "meanings": [
+        "chiamare"
+      ]
+    },
+    {
+      "id": "U+5531",
+      "glyph": "唱",
+      "familyId": "bocca",
+      "meanings": [
+        "cantare"
+      ]
+    },
+    {
+      "id": "U+95EE",
+      "glyph": "问",
+      "familyId": "bocca",
+      "meanings": [
+        "chiedere"
+      ]
+    },
+    {
+      "id": "U+5417",
+      "glyph": "吗",
+      "familyId": "bocca",
+      "meanings": [
+        "particella interrogativa"
+      ]
+    },
+    {
+      "id": "U+5427",
+      "glyph": "吧",
+      "familyId": "bocca",
+      "meanings": [
+        "particella di proposta"
+      ]
+    },
+    {
+      "id": "U+5462",
+      "glyph": "呢",
+      "familyId": "bocca",
+      "meanings": [
+        "particella interrogativa"
+      ]
+    },
+    {
+      "id": "U+542C",
+      "glyph": "听",
+      "familyId": "bocca",
+      "meanings": [
+        "ascoltare"
+      ]
+    },
+    {
+      "id": "U+6C34",
+      "glyph": "水",
+      "familyId": "acqua",
+      "meanings": [
+        "acqua"
+      ]
+    },
+    {
+      "id": "U+6CB3",
+      "glyph": "河",
+      "familyId": "acqua",
+      "meanings": [
+        "fiume"
+      ]
+    },
+    {
+      "id": "U+6D77",
+      "glyph": "海",
+      "familyId": "acqua",
+      "meanings": [
+        "mare"
+      ]
+    },
+    {
+      "id": "U+6E56",
+      "glyph": "湖",
+      "familyId": "acqua",
+      "meanings": [
+        "lago"
+      ]
+    },
+    {
+      "id": "U+6D0B",
+      "glyph": "洋",
+      "familyId": "acqua",
+      "meanings": [
+        "oceano"
+      ]
+    },
+    {
+      "id": "U+6D17",
+      "glyph": "洗",
+      "familyId": "acqua",
+      "meanings": [
+        "lavare"
+      ]
+    },
+    {
+      "id": "U+6E05",
+      "glyph": "清",
+      "familyId": "acqua",
+      "meanings": [
+        "chiaro",
+        "pulito"
+      ]
+    },
+    {
+      "id": "U+6D3B",
+      "glyph": "活",
+      "familyId": "acqua",
+      "meanings": [
+        "vivere",
+        "vivo"
+      ]
+    },
+    {
+      "id": "U+9152",
+      "glyph": "酒",
+      "familyId": "acqua",
+      "meanings": [
+        "alcol",
+        "vino"
+      ]
+    },
+    {
+      "id": "U+6CA1",
+      "glyph": "没",
+      "familyId": "acqua",
+      "meanings": [
+        "non avere",
+        "non esserci"
+      ]
+    },
+    {
+      "id": "U+6728",
+      "glyph": "木",
+      "familyId": "legno",
+      "meanings": [
+        "albero",
+        "legno"
+      ]
+    },
+    {
+      "id": "U+6797",
+      "glyph": "林",
+      "familyId": "legno",
+      "meanings": [
+        "bosco"
+      ]
+    },
+    {
+      "id": "U+68EE",
+      "glyph": "森",
+      "familyId": "legno",
+      "meanings": [
+        "foresta"
+      ]
+    },
+    {
+      "id": "U+6811",
+      "glyph": "树",
+      "familyId": "legno",
+      "meanings": [
+        "albero"
+      ]
+    },
+    {
+      "id": "U+6751",
+      "glyph": "村",
+      "familyId": "legno",
+      "meanings": [
+        "villaggio"
+      ]
+    },
+    {
+      "id": "U+6821",
+      "glyph": "校",
+      "familyId": "legno",
+      "meanings": [
+        "scuola"
+      ]
+    },
+    {
+      "id": "U+684C",
+      "glyph": "桌",
+      "familyId": "legno",
+      "meanings": [
+        "tavolo"
+      ]
+    },
+    {
+      "id": "U+6905",
+      "glyph": "椅",
+      "familyId": "legno",
+      "meanings": [
+        "sedia"
+      ]
+    },
+    {
+      "id": "U+672C",
+      "glyph": "本",
+      "familyId": "legno",
+      "meanings": [
+        "libro",
+        "contatore"
+      ]
+    },
+    {
+      "id": "U+673A",
+      "glyph": "机",
+      "familyId": "legno",
+      "meanings": [
+        "macchina"
+      ]
+    },
+    {
+      "id": "U+5973",
+      "glyph": "女",
+      "familyId": "famiglia",
+      "meanings": [
+        "donna",
+        "femmina"
+      ]
+    },
+    {
+      "id": "U+597D",
+      "glyph": "好",
+      "familyId": "famiglia",
+      "meanings": [
+        "buono",
+        "bene"
+      ]
+    },
+    {
+      "id": "U+5988",
+      "glyph": "妈",
+      "familyId": "famiglia",
+      "meanings": [
+        "mamma"
+      ]
+    },
+    {
+      "id": "U+59D0",
+      "glyph": "姐",
+      "familyId": "famiglia",
+      "meanings": [
+        "sorella maggiore"
+      ]
+    },
+    {
+      "id": "U+59B9",
+      "glyph": "妹",
+      "familyId": "famiglia",
+      "meanings": [
+        "sorella minore"
+      ]
+    },
+    {
+      "id": "U+5979",
+      "glyph": "她",
+      "familyId": "famiglia",
+      "meanings": [
+        "lei"
+      ]
+    },
+    {
+      "id": "U+59D3",
+      "glyph": "姓",
+      "familyId": "famiglia",
+      "meanings": [
+        "cognome"
+      ]
+    },
+    {
+      "id": "U+5976",
+      "glyph": "奶",
+      "familyId": "famiglia",
+      "meanings": [
+        "latte",
+        "nonna"
+      ]
+    },
+    {
+      "id": "U+5A03",
+      "glyph": "娃",
+      "familyId": "famiglia",
+      "meanings": [
+        "bambina",
+        "bambola"
+      ]
+    },
+    {
+      "id": "U+5A5A",
+      "glyph": "婚",
+      "familyId": "famiglia",
+      "meanings": [
+        "matrimonio"
+      ]
+    },
+    {
+      "id": "U+624B",
+      "glyph": "手",
+      "familyId": "mani",
+      "meanings": [
+        "mano"
+      ]
+    },
+    {
+      "id": "U+6253",
+      "glyph": "打",
+      "familyId": "mani",
+      "meanings": [
+        "colpire",
+        "fare"
+      ]
+    },
+    {
+      "id": "U+627E",
+      "glyph": "找",
+      "familyId": "mani",
+      "meanings": [
+        "cercare"
+      ]
+    },
+    {
+      "id": "U+628A",
+      "glyph": "把",
+      "familyId": "mani",
+      "meanings": [
+        "tenere",
+        "manico"
+      ]
+    },
+    {
+      "id": "U+62C9",
+      "glyph": "拉",
+      "familyId": "mani",
+      "meanings": [
+        "tirare"
+      ]
+    },
+    {
+      "id": "U+63A8",
+      "glyph": "推",
+      "familyId": "mani",
+      "meanings": [
+        "spingere"
+      ]
+    },
+    {
+      "id": "U+62FF",
+      "glyph": "拿",
+      "familyId": "mani",
+      "meanings": [
+        "prendere"
+      ]
+    },
+    {
+      "id": "U+63D0",
+      "glyph": "提",
+      "familyId": "mani",
+      "meanings": [
+        "sollevare"
+      ]
+    },
+    {
+      "id": "U+62CD",
+      "glyph": "拍",
+      "familyId": "mani",
+      "meanings": [
+        "battere",
+        "scattare"
+      ]
+    },
+    {
+      "id": "U+6307",
+      "glyph": "指",
+      "familyId": "mani",
+      "meanings": [
+        "indicare",
+        "dito"
+      ]
+    },
+    {
+      "id": "U+65E5",
+      "glyph": "日",
+      "familyId": "sole",
+      "meanings": [
+        "sole",
+        "giorno"
+      ]
+    },
+    {
+      "id": "U+660E",
+      "glyph": "明",
+      "familyId": "sole",
+      "meanings": [
+        "luminoso",
+        "domani"
+      ]
+    },
+    {
+      "id": "U+65E9",
+      "glyph": "早",
+      "familyId": "sole",
+      "meanings": [
+        "presto",
+        "mattina"
+      ]
+    },
+    {
+      "id": "U+665A",
+      "glyph": "晚",
+      "familyId": "sole",
+      "meanings": [
+        "tardi",
+        "sera"
+      ]
+    },
+    {
+      "id": "U+65F6",
+      "glyph": "时",
+      "familyId": "sole",
+      "meanings": [
+        "ora",
+        "tempo"
+      ]
+    },
+    {
+      "id": "U+6674",
+      "glyph": "晴",
+      "familyId": "sole",
+      "meanings": [
+        "sereno"
+      ]
+    },
+    {
+      "id": "U+661F",
+      "glyph": "星",
+      "familyId": "sole",
+      "meanings": [
+        "stella"
+      ]
+    },
+    {
+      "id": "U+6625",
+      "glyph": "春",
+      "familyId": "sole",
+      "meanings": [
+        "primavera"
+      ]
+    },
+    {
+      "id": "U+6628",
+      "glyph": "昨",
+      "familyId": "sole",
+      "meanings": [
+        "ieri"
+      ]
+    },
+    {
+      "id": "U+662F",
+      "glyph": "是",
+      "familyId": "sole",
+      "meanings": [
+        "essere",
+        "sì"
+      ]
+    },
+    {
+      "id": "U+82B1",
+      "glyph": "花",
+      "familyId": "piante",
+      "meanings": [
+        "fiore"
+      ]
+    },
+    {
+      "id": "U+8349",
+      "glyph": "草",
+      "familyId": "piante",
+      "meanings": [
+        "erba"
+      ]
+    },
+    {
+      "id": "U+8336",
+      "glyph": "茶",
+      "familyId": "piante",
+      "meanings": [
+        "tè"
+      ]
+    },
+    {
+      "id": "U+83DC",
+      "glyph": "菜",
+      "familyId": "piante",
+      "meanings": [
+        "verdura",
+        "piatto"
+      ]
+    },
+    {
+      "id": "U+836F",
+      "glyph": "药",
+      "familyId": "piante",
+      "meanings": [
+        "medicina"
+      ]
+    },
+    {
+      "id": "U+82F1",
+      "glyph": "英",
+      "familyId": "piante",
+      "meanings": [
+        "fiore",
+        "inglese"
+      ]
+    },
+    {
+      "id": "U+84DD",
+      "glyph": "蓝",
+      "familyId": "piante",
+      "meanings": [
+        "blu"
+      ]
+    },
+    {
+      "id": "U+83B2",
+      "glyph": "莲",
+      "familyId": "piante",
+      "meanings": [
+        "loto"
+      ]
+    },
+    {
+      "id": "U+82E6",
+      "glyph": "苦",
+      "familyId": "piante",
+      "meanings": [
+        "amaro"
+      ]
+    },
+    {
+      "id": "U+82BD",
+      "glyph": "芽",
+      "familyId": "piante",
+      "meanings": [
+        "germoglio"
+      ]
+    },
+    {
+      "id": "U+5FC3",
+      "glyph": "心",
+      "familyId": "cuore",
+      "meanings": [
+        "cuore",
+        "mente"
+      ]
+    },
+    {
+      "id": "U+60F3",
+      "glyph": "想",
+      "familyId": "cuore",
+      "meanings": [
+        "pensare",
+        "desiderare"
+      ]
+    },
+    {
+      "id": "U+601D",
+      "glyph": "思",
+      "familyId": "cuore",
+      "meanings": [
+        "pensare"
+      ]
+    },
+    {
+      "id": "U+5FEB",
+      "glyph": "快",
+      "familyId": "cuore",
+      "meanings": [
+        "veloce",
+        "contento"
+      ]
+    },
+    {
+      "id": "U+5FD9",
+      "glyph": "忙",
+      "familyId": "cuore",
+      "meanings": [
+        "occupato"
+      ]
+    },
+    {
+      "id": "U+6015",
+      "glyph": "怕",
+      "familyId": "cuore",
+      "meanings": [
+        "avere paura"
+      ]
+    },
+    {
+      "id": "U+7231",
+      "glyph": "爱",
+      "familyId": "cuore",
+      "meanings": [
+        "amare",
+        "amore"
+      ]
+    },
+    {
+      "id": "U+60C5",
+      "glyph": "情",
+      "familyId": "cuore",
+      "meanings": [
+        "sentimento"
+      ]
+    },
+    {
+      "id": "U+5FD8",
+      "glyph": "忘",
+      "familyId": "cuore",
+      "meanings": [
+        "dimenticare"
+      ]
+    },
+    {
+      "id": "U+61C2",
+      "glyph": "懂",
+      "familyId": "cuore",
+      "meanings": [
+        "capire"
+      ]
+    },
+    {
+      "id": "U+5BB6",
+      "glyph": "家",
+      "familyId": "riparo",
+      "meanings": [
+        "casa",
+        "famiglia"
+      ]
+    },
+    {
+      "id": "U+5B89",
+      "glyph": "安",
+      "familyId": "riparo",
+      "meanings": [
+        "tranquillo",
+        "sicuro"
+      ]
+    },
+    {
+      "id": "U+5B57",
+      "glyph": "字",
+      "familyId": "riparo",
+      "meanings": [
+        "carattere",
+        "parola"
+      ]
+    },
+    {
+      "id": "U+5BA4",
+      "glyph": "室",
+      "familyId": "riparo",
+      "meanings": [
+        "stanza"
+      ]
+    },
+    {
+      "id": "U+5B9D",
+      "glyph": "宝",
+      "familyId": "riparo",
+      "meanings": [
+        "tesoro"
+      ]
+    },
+    {
+      "id": "U+5BA2",
+      "glyph": "客",
+      "familyId": "riparo",
+      "meanings": [
+        "ospite",
+        "cliente"
+      ]
+    },
+    {
+      "id": "U+5B83",
+      "glyph": "它",
+      "familyId": "riparo",
+      "meanings": [
+        "esso",
+        "essa"
+      ]
+    },
+    {
+      "id": "U+5B9A",
+      "glyph": "定",
+      "familyId": "riparo",
+      "meanings": [
+        "decidere",
+        "fissare"
+      ]
+    },
+    {
+      "id": "U+5B8C",
+      "glyph": "完",
+      "familyId": "riparo",
+      "meanings": [
+        "finire",
+        "completo"
+      ]
+    },
+    {
+      "id": "U+5B9E",
+      "glyph": "实",
+      "familyId": "riparo",
+      "meanings": [
+        "reale",
+        "concreto"
+      ]
+    }
+  ]
+}
