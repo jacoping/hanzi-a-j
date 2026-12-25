@@ -368,3 +368,100 @@ main > h2 {
     font-size: 36px;
   }
 }
+.modes,
+.options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 18px 0;
+}
+.modes button,
+.options button,
+.solution {
+  border: 2px solid #deded3;
+  padding: 6px;
+  overflow-wrap: anywhere;
+}
+.modes button[aria-pressed="true"] {
+  border-color: #17786c;
+}
+.panel h2:not(:first-child) {
+  font-size: 20px;
+}
+.board button {
+  flex-direction: column;
+  gap: 0;
+  padding: 6px;
+}
+.board small {
+  font-size: 16px;
+}
+.quiz {
+  max-width: 680px;
+  margin: 12px auto;
+  text-align: center;
+}
+.quiz b,
+.quiz h2 {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.quiz h2:not(:first-child) {
+  font-size: 22px;
+  margin-top: 18px;
+}
+.quiz strong {
+  margin: 0;
+  color: #116e64;
+  font-size: 30px;
+}
+.quiz strong span {
+  font-size: 56px;
+}
+.options button {
+  min-height: 100px;
+  position: relative;
+  font-size: 19px;
+}
+.options span {
+  font-size: 46px;
+}
+.options svg {
+  position: absolute;
+  right: 4px;
+  top: 3px;
+}
+.options .wrong {
+  background: #eee;
+  color: #6b6262;
+  text-decoration: line-through;
+}
+.options .correct {
+  background: #dcf6e8;
+  border-color: #16776a;
+  color: #11665a;
+}
+.solution {
+  margin: 20px auto 0;
+}
+.quiz [role="status"] {
+  min-height: 44px;
+}
+@media (max-width: 520px) {
+  .options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .options button {
+    min-height: 80px;
+    font-size: 16px;
+  }
+  .modes {
+    grid-template-columns: 1fr;
+  }
+  .options span {
+    font-size: 36px;
+  }
+  .board .done {
+    padding-top: 20px;
+  }
+}

@@ -4,7 +4,13 @@ Un gioco web in italiano per riconoscere i caratteri cinesi semplificati e capir
 
 ## Stato
 
-La prima versione giocabile permette di scegliere più famiglie, esplorare 4, 6 o 8 coppie e ripassare gli errori sul dispositivo. Le etichette usano il primo significato importato. La revisione editoriale è aperta.
+Scegli una o più famiglie e una modalità.
+
+- **Memory** con 4, 6 o 8 coppie di caratteri uguali. La traduzione compare solo sulle coppie trovate. Gli errori si possono ripassare sul dispositivo.
+- **Quiz carattere** per trovare il carattere dato il significato.
+- **Quiz significato** per trovare la traduzione dato il carattere.
+
+Ogni quiz propone 10 domande con 6 scelte. Puoi riprovare o mostrare la soluzione. Conta il primo tentativo. Le etichette usano il primo significato importato. La revisione editoriale è aperta.
 
 ## Sviluppo con Node.js 24
 

@@ -23,7 +23,22 @@ export function choose(pool: Entry[], count: number) {
     .slice(0, count);
 }
 export function deal(entries: Entry[]) {
-  return shuffle(
-    entries.flatMap((e) => [true, false].map((face) => ({ entry: e, face }))),
-  );
+  return shuffle([...entries, ...entries]);
+}
+
+export const questionCount = 10;
+export const optionCount = 6;
+export function questions(pool: Entry[]) {
+  return shuffle(pool)
+    .slice(0, questionCount)
+    .map((answer) => {
+      const alternatives = pool.filter(
+        (e) => !e.meanings.some((m) => answer.meanings.includes(m)),
+      );
+      const options = shuffle([
+        answer,
+        ...choose(alternatives, optionCount - 1),
+      ]);
+      return { answer, options };
+    });
 }

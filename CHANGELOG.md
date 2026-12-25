@@ -1,5 +1,11 @@
 # Registro del progetto
 
+## HM-08 · codex/quiz
+
+- Memory con traduzione solo dopo un abbinamento riuscito. Aggiunti Quiz carattere e Quiz significato con riepilogo.
+- Verificati quattro test Node, build e partite complete in Chromium a 320 px con tentativi errati e soluzione guidata. Safari su iPad fisico resta da verificare.
+- Prossimo passo HM-03 per la revisione delle definizioni.
+
 ## Prima versione giocabile · codex/hanzi-pages
 
 - HM-02 con React, TypeScript, Vite e Actions per Pages (ADR 0002). Aggiunti Memory, esplorazione e ripasso locale.

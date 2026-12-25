@@ -1,3 +1,4 @@
+import { Quiz } from "./Quiz";
 import { useEffect, useRef, useState } from "react";
 import {
   BookOpen,
@@ -50,6 +51,10 @@ function App() {
       4,
     ),
   );
+  const modes = ["Memory", "Quiz carattere", "Quiz significato"];
+  const [mode, setMode] = useState(modes[0]);
+  const [quiz, setQuiz] = useState(false);
+  const [summary, setSummary] = useState(false);
   const [cards, setCards] = useState<ReturnType<typeof deal>>([]);
   const [open, setOpen] = useState<number[]>([]);
   const [won, setWon] = useState<string[]>([]);
@@ -80,6 +85,8 @@ function App() {
     );
   }
   function start(entries: Entry[]) {
+    setQuiz(false);
+    setSummary(false);
     dialog.current?.close();
     setCards(deal(entries));
     setOpen([]);
@@ -94,14 +101,14 @@ function App() {
     return () => clearTimeout(timer);
   }, [open]);
   function flip(i: number) {
-    const e = cards[i].entry;
+    const e = cards[i];
     if (open.length === 2 || open.includes(i) || won.includes(e.id)) return;
     if (!open.length) {
       setOpen([i]);
       return;
     }
     setMoves(moves + 1);
-    const other = cards[open[0]].entry;
+    const other = cards[open[0]];
     if (other === e) {
       setWon([...won, e.id]);
       setOpen([]);
@@ -119,6 +126,7 @@ function App() {
           <Glyph value="字" /> Hanzi A-J
         </strong>
         <button
+          disabled={quiz || (cards.length > 0 && !complete)}
           onClick={() => {
             setHelp(false);
             dialog.current?.showModal();
@@ -138,15 +146,21 @@ function App() {
         </button>
       </header>
       <main>
-        {!cards.length ? (
+        {quiz ? (
+          <Quiz
+            character={mode === "Quiz carattere"}
+            pool={data.entries.filter((e) => families.includes(e.familyId))}
+            exit={() => setQuiz(false)}
+          />
+        ) : !cards.length ? (
           <>
             <section className="hero">
               <b>
                 <Layers />
                 {data.title}
               </b>
-              <h1>Memory Hanzi</h1>
-              <p>Abbina ogni carattere al suo significato in italiano.</p>
+              <h1>Hanzi A-J</h1>
+              <p>Trova le coppie o mettiti alla prova con un quiz.</p>
             </section>
             <div className="columns">
               <section>
@@ -193,31 +207,72 @@ function App() {
               </section>
               <section className="panel">
                 <h2>
-                  <i>2</i>Quante coppie?
+                  <i>2</i>Scegli il gioco
                 </h2>
-                <div className="sizes">
-                  {[4, 6, 8].map((n) => (
+                <div className="modes">
+                  {modes.map((m) => (
                     <button
-                      aria-pressed={size === n}
-                      key={n}
-                      onClick={() => refresh(families, n)}
+                      key={m}
+                      aria-pressed={mode === m}
+                      onClick={() => setMode(m)}
                     >
-                      {n}
+                      {m}
                     </button>
                   ))}
                 </div>
-                <div className="row">
-                  Esplora le carte
-                  <button onClick={() => refresh()}>
-                    <Shuffle />
-                    Cambia
-                  </button>
-                </div>
-                <Study entries={deck} />
-                <button className="primary" onClick={() => start(deck)}>
-                  <Play fill="currentColor" />
-                  Gioca
-                </button>
+                {mode !== "Memory" ? (
+                  <>
+                    <p>
+                      {mode === "Quiz carattere"
+                        ? "Leggi il significato e trova il carattere."
+                        : "Osserva il carattere e trova il significato."}
+                    </p>
+                    <p>10 domande · 6 opzioni per domanda</p>
+                    <button
+                      className="primary"
+                      onClick={() => {
+                        setQuiz(true);
+                        window.scrollTo(0, 0);
+                      }}
+                    >
+                      <Play />
+                      Inizia quiz
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    <h2>Quante coppie?</h2>
+                    <div className="sizes">
+                      {[4, 6, 8].map((n) => (
+                        <button
+                          aria-pressed={size === n}
+                          key={n}
+                          onClick={() => refresh(families, n)}
+                        >
+                          {n}
+                        </button>
+                      ))}
+                    </div>
+                    <div className="row">
+                      Esplora le carte
+                      <button onClick={() => refresh()}>
+                        <Shuffle />
+                        Cambia
+                      </button>
+                    </div>
+                    <div className="study">
+                      {deck.map((e) => (
+                        <div key={e.id}>
+                          <Glyph value={e.glyph} />
+                        </div>
+                      ))}
+                    </div>
+                    <button className="primary" onClick={() => start(deck)}>
+                      <Play fill="currentColor" />
+                      Gioca a Memory
+                    </button>
+                  </>
+                )}
               </section>
             </div>
           </>
@@ -232,7 +287,7 @@ function App() {
               <ArrowLeft />
               Torna alla scelta
             </button>
-            {complete ? (
+            {summary ? (
               <section className="panel finish">
                 <Trophy size={54} />
                 <h1>Ce l’hai fatta!</h1>
@@ -248,9 +303,7 @@ function App() {
                     </button>
                   </>
                 )}
-                <button
-                  onClick={() => start([...new Set(cards.map((c) => c.entry))])}
-                >
+                <button onClick={() => start([...new Set(cards)])}>
                   <RotateCcw />
                   Gioca ancora
                 </button>
@@ -261,8 +314,13 @@ function App() {
                   {won.length} di {cards.length / 2} coppie · {moves} mosse{" "}
                   {open.length === 2 ? "· Riprova!" : ""}
                 </h2>
+                {complete && (
+                  <button className="primary" onClick={() => setSummary(true)}>
+                    Vedi risultati
+                  </button>
+                )}
                 <div className="board">
-                  {cards.map(({ entry: e, face }, i) => {
+                  {cards.map((e, i) => {
                     const done = won.includes(e.id),
                       shown = done || open.includes(i);
                     return (
@@ -271,7 +329,8 @@ function App() {
                         aria-disabled={shown || open.length === 2}
                         aria-label={
                           shown
-                            ? (face ? e.glyph : e.meanings[0]) +
+                            ? e.glyph +
+                              (done ? ", " + e.meanings[0] : "") +
                               (done ? ", abbinata" : ", scoperta")
                             : "Carta " + (i + 1) + ", coperta"
                         }
@@ -280,11 +339,10 @@ function App() {
                       >
                         {done && <Check />}
                         {shown ? (
-                          face ? (
+                          <>
                             <Glyph value={e.glyph} />
-                          ) : (
-                            e.meanings[0]
-                          )
+                            {done && <small>{e.meanings[0]}</small>}
+                          </>
                         ) : (
                           "?"
                         )}
@@ -308,9 +366,13 @@ function App() {
           <>
             <h2>Come si gioca</h2>
             <p>
-              Studia le carte, poi premi Gioca. Scopri due carte alla volta.
-              Trova un carattere e la parola italiana corrispondente. Se sbagli,
-              le carte si coprono di nuovo. Puoi provare senza limiti di tempo!
+              Memory · Trova due caratteri uguali. Solo quando trovi una coppia
+              compare il significato. Le coppie trovate restano visibili.
+            </p>
+            <p>
+              Quiz · Scegli il carattere o il significato corretto. Puoi
+              riprovare o mostrare la soluzione. Il punteggio conta le risposte
+              corrette al primo tentativo.
             </p>
           </>
         ) : (

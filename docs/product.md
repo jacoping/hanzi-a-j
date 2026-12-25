@@ -5,8 +5,8 @@ Per bambini di circa dieci anni che giocano in famiglia. Lingua dell'interfaccia
 ## Percorso iniziale
 
 1. **Collezioni**. Apri I primi 100 e scegli una famiglia. Dopo le prime partite puoi mescolarne più di una.
-2. **Esplora**. Guarda pochi caratteri grandi, il loro significato e una scheda con il componente evidenziato in esempi verificati.
-3. **Memory**. Gira due carte toccandole. Ogni coppia unisce un carattere alla sua definizione italiana. Parti con 4 coppie, passa a 6 o 8. Le carte abbinate restano visibili. Una coppia errata si richiude dopo una breve pausa. Mostra le coppie più difficili nel riepilogo e consenti di rigiocarle.
+2. **Memory**. Scegli 4, 6 o 8 coppie. L’anteprima mostra solo i caratteri. Trova due tessere con lo stesso carattere per vedere la traduzione su entrambe. Una coppia errata si richiude senza traduzione. Le coppie completate restano visibili fino alla richiesta del riepilogo.
+3. **Quiz**. Dieci domande distinte dalle famiglie selezionate. In Quiz carattere scegli fra sei caratteri dato un significato. In Quiz significato scegli fra sei significati dato un carattere. Ogni errore disattiva la scelta. Mostra soluzione conclude la domanda senza punti. Il punteggio conta le risposte corrette al primo tentativo. Il riepilogo del quiz resta separato dal ripasso locale del Memory.
 4. **Riconosci il radicale**. In un carattere già visto scegli fra poche forme, per esempio 氵 in 河. La risposta spiega il collegamento in una frase. Usa casi semplici e controllati, con la posizione mostrata anche visivamente.
 
 Partite senza timer obbligatorio. Carte scelte solo tra definizioni distinguibili. Per esempio due voci con «particella interrogativa» non appaiono insieme con la stessa etichetta. Dati di ripasso salvati sul dispositivo, con un comando per azzerarli.
