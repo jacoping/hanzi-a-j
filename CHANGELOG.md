@@ -1,5 +1,10 @@
 # Registro del progetto
 
+## HM-11 · codex/componenti
+
+- Sostituiti gli esempi con 92 schede visive nel Quiz carattere. Mantenute le etichette aggiornate per 们 e 信.
+- Otto test e build superati. Verificati 100 quesiti a 320 px in Chromium. Safari iPad fisico resta da verificare.
+
 ## HM-10 · codex/esempi
 
 - Aggiornate le etichette di 们 e 信. Gli esempi sono facoltativi dopo la risposta. Verificati otto test, build e dieci domande in Chromium a 320 px.

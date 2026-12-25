@@ -114,8 +114,7 @@
       "meanings": [
         "indica più persone"
       ],
-      "label": "indica più persone",
-      "example": "朋友们 — amici"
+      "label": "indica più persone"
     },
     {
       "id": "U+4F11",
@@ -152,8 +151,7 @@
         "fare",
         "lavoro"
       ],
-      "label": "fare un lavoro",
-      "example": "工作 — lavorare"
+      "label": "fare un lavoro"
     },
     {
       "id": "U+4FE1",
@@ -173,8 +171,7 @@
         "generazione",
         "sostituire"
       ],
-      "label": "prendere il posto di qualcuno",
-      "example": "代替 — sostituire"
+      "label": "prendere il posto di qualcuno"
     },
     {
       "id": "U+53E3",
@@ -210,8 +207,7 @@
       "meanings": [
         "chiamare"
       ],
-      "label": "chiamarsi",
-      "example": "我叫安娜。 — Mi chiamo Anna."
+      "label": "chiamarsi"
     },
     {
       "id": "U+5531",
@@ -238,8 +234,7 @@
       "meanings": [
         "domanda da sì o no"
       ],
-      "label": "domanda da sì o no",
-      "example": "你好吗？ — Stai bene?"
+      "label": "domanda da sì o no"
     },
     {
       "id": "U+5427",
@@ -248,8 +243,7 @@
       "meanings": [
         "proporre di fare qualcosa"
       ],
-      "label": "una proposta, come «andiamo!»",
-      "example": "走吧！ — Andiamo!"
+      "label": "una proposta, come «andiamo!»"
     },
     {
       "id": "U+5462",
@@ -258,8 +252,7 @@
       "meanings": [
         "chiedere «e tu?»"
       ],
-      "label": "e tu?",
-      "example": "你呢？ — E tu?"
+      "label": "e tu?"
     },
     {
       "id": "U+542C",
@@ -445,8 +438,7 @@
         "libro",
         "contatore"
       ],
-      "label": "origine",
-      "example": "本来 — in origine"
+      "label": "origine"
     },
     {
       "id": "U+673A",
@@ -455,8 +447,7 @@
       "meanings": [
         "macchina"
       ],
-      "label": "macchinario",
-      "example": "机器 — macchina"
+      "label": "macchinario"
     },
     {
       "id": "U+5973",
@@ -531,8 +522,7 @@
         "latte",
         "nonna"
       ],
-      "label": "latte",
-      "example": "牛奶 — latte di mucca"
+      "label": "latte"
     },
     {
       "id": "U+5A03",
@@ -589,8 +579,7 @@
         "tenere",
         "manico"
       ],
-      "label": "manico",
-      "example": "门把 — maniglia della porta"
+      "label": "manico"
     },
     {
       "id": "U+62C9",
@@ -636,8 +625,7 @@
         "battere",
         "scattare"
       ],
-      "label": "scattare una foto",
-      "example": "拍照 — scattare una foto"
+      "label": "scattare una foto"
     },
     {
       "id": "U+6307",
@@ -667,8 +655,7 @@
         "luminoso",
         "domani"
       ],
-      "label": "luminoso",
-      "example": "明亮 — luminoso"
+      "label": "luminoso"
     },
     {
       "id": "U+65E9",
@@ -800,8 +787,7 @@
         "fiore",
         "inglese"
       ],
-      "label": "inglese",
-      "example": "英语 — lingua inglese"
+      "label": "inglese"
     },
     {
       "id": "U+84DD",
@@ -857,8 +843,7 @@
         "pensare",
         "desiderare"
       ],
-      "label": "desiderare",
-      "example": "我想去。 — Voglio andare."
+      "label": "desiderare"
     },
     {
       "id": "U+601D",
@@ -867,8 +852,7 @@
       "meanings": [
         "pensare"
       ],
-      "label": "pensare",
-      "example": "思考 — pensare"
+      "label": "pensare"
     },
     {
       "id": "U+5FEB",
@@ -1001,8 +985,7 @@
         "esso",
         "essa"
       ],
-      "label": "per cose e animali",
-      "example": "它是小猫。 — È un gattino."
+      "label": "per cose e animali"
     },
     {
       "id": "U+5B9A",

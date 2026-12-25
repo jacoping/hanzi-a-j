@@ -31,3 +31,7 @@ Verificati sette test, build e quattro modalità in Chromium. Restano schema, Un
 ## HM-10 · Fatto su codex/esempi
 Codex · Chiarire 们, 信 ed esempi dei quiz.
 Otto test e build superati. Verificato il Quiz significato in Chromium. Segue HM-03.
+
+## HM-11 · Fatto su codex/componenti
+Codex · Composizione dei caratteri nel quiz.
+Verificati tutti i 100 caratteri in Chromium. Segue HM-03 per la classificazione dei radicali di dizionario.

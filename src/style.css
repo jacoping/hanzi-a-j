@@ -493,13 +493,6 @@ main > h2 {
   overflow-wrap: anywhere;
   max-width: 100%;
 }
-.example {
-  font-size: 16px;
-  margin-top: 8px;
-}
-.example span {
-  font-size: 22px;
-}
 .options button:disabled {
   padding-top: 22px;
 }
@@ -512,14 +505,34 @@ main > h2 {
     font-size: 16px;
   }
 }
-.example summary {
-  cursor: pointer;
-  padding: 10px;
-  min-height: 48px;
-  color: #11665a;
-  background: #e5f6ef;
-  border-radius: 12px;
+.composition {
+  margin: 8px auto;
+  padding: 14px;
+  background: #fffcf5;
+  border: 1px solid #e6e5db;
+  border-radius: 16px;
 }
-.example div {
-  padding: 10px;
+.composition h3,
+.composition p {
+  margin: 0;
+}
+.composition span {
+  font-size: 1.2em;
+}
+.pieces,
+.pieces div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+.pieces {
+  margin: 10px auto;
+  font-size: 20px;
+  gap: 3px;
+}
+.pieces svg {
+  width: 90px;
+  min-width: 0;
+  aspect-ratio: 1;
 }

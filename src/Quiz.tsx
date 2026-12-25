@@ -1,3 +1,4 @@
+import { Composition } from "./Composition";
 import { useState } from "react";
 import { ArrowLeft, Check, X } from "lucide-react";
 import { questions, type Entry } from "./game.ts";
@@ -127,19 +128,8 @@ export function Quiz({
                 "Scegli una risposta."
               )}
             </div>
-            {solved && current.answer.example && (
-              <details className="example" key={current.answer.id}>
-                <summary>
-                  Come si usa <span lang="zh-Hans">{current.answer.glyph}</span>
-                  ?
-                </summary>
-                <div>
-                  <span lang="zh-Hans">
-                    {current.answer.example.split(" — ")[0]}
-                  </span>{" "}
-                  vuol dire «{current.answer.example.split(" — ")[1]}».
-                </div>
-              </details>
+            {character && solved && (
+              <Composition glyph={current.answer.glyph} />
             )}
             {solved ? (
               <button className="primary" onClick={next}>

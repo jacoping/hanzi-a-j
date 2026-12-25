@@ -8,7 +8,7 @@ Scegli una o più famiglie e una modalità.
 
 - **Memory** con 4, 6 o 8 coppie di caratteri uguali. La traduzione compare solo sulle coppie trovate. Gli errori si possono ripassare sul dispositivo.
 - **Memory Plus** con tutte le tessere scoperte. Abbina ogni carattere al suo significato.
-- **Quiz carattere** per trovare il carattere dato il significato.
+- **Quiz carattere** per trovare il carattere dato il significato. Dopo la risposta, scopri come si combinano le parti dei caratteri composti.
 - **Quiz significato** per trovare la traduzione dato il carattere.
 
 Ogni quiz propone 10 domande con 6 scelte. Puoi riprovare o mostrare la soluzione. Conta il primo tentativo. Le 100 etichette didattiche e le esclusioni sono descritte in [contenuti](docs/content.md).
