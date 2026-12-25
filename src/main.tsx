@@ -36,7 +36,7 @@ function Study({ entries }: { entries: Entry[] }) {
       {entries.map((e) => (
         <div key={e.id}>
           <Glyph value={e.glyph} />
-          {e.meanings[0]}
+          {e.label}
         </div>
       ))}
     </div>
@@ -51,8 +51,9 @@ function App() {
       4,
     ),
   );
-  const modes = ["Memory", "Quiz carattere", "Quiz significato"];
+  const modes = ["Memory", "Memory Plus", "Quiz carattere", "Quiz significato"];
   const [mode, setMode] = useState(modes[0]);
+  const plus = mode === "Memory Plus";
   const [quiz, setQuiz] = useState(false);
   const [summary, setSummary] = useState(false);
   const [cards, setCards] = useState<ReturnType<typeof deal>>([]);
@@ -60,7 +61,7 @@ function App() {
   const [won, setWon] = useState<string[]>([]);
   const [errors, setErrors] = useState<Entry[]>([]);
   const [moves, setMoves] = useState(0);
-  const [review, setReview] = useState(read);
+  const [review, setReview] = useState<Entry[]>(read);
   const [warning, warn] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const [help, setHelp] = useState(false);
@@ -88,7 +89,7 @@ function App() {
     setQuiz(false);
     setSummary(false);
     dialog.current?.close();
-    setCards(deal(entries));
+    setCards(deal(entries, plus));
     setOpen([]);
     setWon([]);
     setErrors([]);
@@ -101,14 +102,23 @@ function App() {
     return () => clearTimeout(timer);
   }, [open]);
   function flip(i: number) {
-    const e = cards[i];
+    const e = cards[i].entry;
+    if (
+      plus &&
+      open.length === 1 &&
+      !won.includes(e.id) &&
+      cards[i].word === cards[open[0]].word
+    ) {
+      setOpen(open.includes(i) ? [] : [i]);
+      return;
+    }
     if (open.length === 2 || open.includes(i) || won.includes(e.id)) return;
     if (!open.length) {
       setOpen([i]);
       return;
     }
     setMoves(moves + 1);
-    const other = cards[open[0]];
+    const other = cards[open[0]].entry;
     if (other === e) {
       setWon([...won, e.id]);
       setOpen([]);
@@ -220,7 +230,7 @@ function App() {
                     </button>
                   ))}
                 </div>
-                {mode !== "Memory" ? (
+                {mode.startsWith("Quiz") ? (
                   <>
                     <p>
                       {mode === "Quiz carattere"
@@ -241,6 +251,12 @@ function App() {
                   </>
                 ) : (
                   <>
+                    {plus && (
+                      <p>
+                        Le tessere sono tutte scoperte. Abbina ogni carattere al
+                        suo significato.
+                      </p>
+                    )}
                     <h2>Quante coppie?</h2>
                     <div className="sizes">
                       {[4, 6, 8].map((n) => (
@@ -269,7 +285,7 @@ function App() {
                     </div>
                     <button className="primary" onClick={() => start(deck)}>
                       <Play fill="currentColor" />
-                      Gioca a Memory
+                      Gioca a {mode}
                     </button>
                   </>
                 )}
@@ -303,7 +319,9 @@ function App() {
                     </button>
                   </>
                 )}
-                <button onClick={() => start([...new Set(cards)])}>
+                <button
+                  onClick={() => start([...new Set(cards.map((c) => c.entry))])}
+                >
                   <RotateCcw />
                   Gioca ancora
                 </button>
@@ -319,10 +337,42 @@ function App() {
                     Vedi risultati
                   </button>
                 )}
+                {plus && !complete && (
+                  <p className="hint" role="status">
+                    {open.length === 2
+                      ? "Riprova!"
+                      : open.length
+                        ? cards[open[0]].word
+                          ? "Ora trova il carattere"
+                          : "Ora trova il significato"
+                        : "Abbina ogni carattere al suo significato"}
+                  </p>
+                )}
                 <div className="board">
-                  {cards.map((e, i) => {
+                  {cards.map(({ entry: e, word }, i) => {
                     const done = won.includes(e.id),
                       shown = done || open.includes(i);
+                    if (plus)
+                      return (
+                        <button
+                          key={i}
+                          className={
+                            done
+                              ? "done"
+                              : open.includes(i)
+                                ? open.length === 2
+                                  ? "mismatch"
+                                  : "picked"
+                                : "ready"
+                          }
+                          disabled={done}
+                          aria-pressed={open.includes(i)}
+                          onClick={() => flip(i)}
+                        >
+                          {done && <Check aria-label="Abbinata" />}
+                          {word ? e.label : <Glyph value={e.glyph} />}
+                        </button>
+                      );
                     return (
                       <button
                         key={i}
@@ -330,7 +380,7 @@ function App() {
                         aria-label={
                           shown
                             ? e.glyph +
-                              (done ? ", " + e.meanings[0] : "") +
+                              (done ? ", " + e.label : "") +
                               (done ? ", abbinata" : ", scoperta")
                             : "Carta " + (i + 1) + ", coperta"
                         }
@@ -341,7 +391,7 @@ function App() {
                         {shown ? (
                           <>
                             <Glyph value={e.glyph} />
-                            {done && <small>{e.meanings[0]}</small>}
+                            {done && <small>{e.label}</small>}
                           </>
                         ) : (
                           "?"
@@ -365,6 +415,10 @@ function App() {
         {help ? (
           <>
             <h2>Come si gioca</h2>
+            <p>
+              Memory Plus · Tocca un carattere e il suo significato, in
+              qualsiasi ordine.
+            </p>
             <p>
               Memory · Trova due caratteri uguali. Solo quando trovi una coppia
               compare il significato. Le coppie trovate restano visibili.

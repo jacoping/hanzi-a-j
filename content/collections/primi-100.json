@@ -86,7 +86,8 @@
       "familyId": "persone",
       "meanings": [
         "persona"
-      ]
+      ],
+      "label": "persona"
     },
     {
       "id": "U+4F60",
@@ -94,7 +95,8 @@
       "familyId": "persone",
       "meanings": [
         "tu"
-      ]
+      ],
+      "label": "tu"
     },
     {
       "id": "U+4ED6",
@@ -102,15 +104,18 @@
       "familyId": "persone",
       "meanings": [
         "lui"
-      ]
+      ],
+      "label": "lui"
     },
     {
       "id": "U+4EEC",
       "glyph": "们",
       "familyId": "persone",
       "meanings": [
-        "plurale delle persone"
-      ]
+        "da «io» a «noi»"
+      ],
+      "label": "da «io» a «noi»",
+      "example": "我们 — noi"
     },
     {
       "id": "U+4F11",
@@ -118,7 +123,8 @@
       "familyId": "persone",
       "meanings": [
         "riposare"
-      ]
+      ],
+      "label": "riposare"
     },
     {
       "id": "U+4F4F",
@@ -126,7 +132,8 @@
       "familyId": "persone",
       "meanings": [
         "abitare"
-      ]
+      ],
+      "label": "abitare"
     },
     {
       "id": "U+4F53",
@@ -134,7 +141,8 @@
       "familyId": "persone",
       "meanings": [
         "corpo"
-      ]
+      ],
+      "label": "corpo"
     },
     {
       "id": "U+4F5C",
@@ -143,7 +151,9 @@
       "meanings": [
         "fare",
         "lavoro"
-      ]
+      ],
+      "label": "fare un lavoro",
+      "example": "工作 — lavorare"
     },
     {
       "id": "U+4FE1",
@@ -152,7 +162,8 @@
       "meanings": [
         "lettera",
         "fiducia"
-      ]
+      ],
+      "label": "lettera da spedire"
     },
     {
       "id": "U+4EE3",
@@ -161,7 +172,9 @@
       "meanings": [
         "generazione",
         "sostituire"
-      ]
+      ],
+      "label": "prendere il posto di qualcuno",
+      "example": "代替 — sostituire"
     },
     {
       "id": "U+53E3",
@@ -169,7 +182,8 @@
       "familyId": "bocca",
       "meanings": [
         "bocca"
-      ]
+      ],
+      "label": "bocca"
     },
     {
       "id": "U+5403",
@@ -177,7 +191,8 @@
       "familyId": "bocca",
       "meanings": [
         "mangiare"
-      ]
+      ],
+      "label": "mangiare"
     },
     {
       "id": "U+559D",
@@ -185,7 +200,8 @@
       "familyId": "bocca",
       "meanings": [
         "bere"
-      ]
+      ],
+      "label": "bere"
     },
     {
       "id": "U+53EB",
@@ -193,7 +209,9 @@
       "familyId": "bocca",
       "meanings": [
         "chiamare"
-      ]
+      ],
+      "label": "chiamarsi",
+      "example": "我叫安娜。 — Mi chiamo Anna."
     },
     {
       "id": "U+5531",
@@ -201,7 +219,8 @@
       "familyId": "bocca",
       "meanings": [
         "cantare"
-      ]
+      ],
+      "label": "cantare"
     },
     {
       "id": "U+95EE",
@@ -209,31 +228,38 @@
       "familyId": "bocca",
       "meanings": [
         "chiedere"
-      ]
+      ],
+      "label": "chiedere"
     },
     {
       "id": "U+5417",
       "glyph": "吗",
       "familyId": "bocca",
       "meanings": [
-        "particella interrogativa"
-      ]
+        "domanda da sì o no"
+      ],
+      "label": "domanda da sì o no",
+      "example": "你好吗？ — Stai bene?"
     },
     {
       "id": "U+5427",
       "glyph": "吧",
       "familyId": "bocca",
       "meanings": [
-        "particella di proposta"
-      ]
+        "proporre di fare qualcosa"
+      ],
+      "label": "una proposta, come «andiamo!»",
+      "example": "走吧！ — Andiamo!"
     },
     {
       "id": "U+5462",
       "glyph": "呢",
       "familyId": "bocca",
       "meanings": [
-        "particella interrogativa"
-      ]
+        "chiedere «e tu?»"
+      ],
+      "label": "e tu?",
+      "example": "你呢？ — E tu?"
     },
     {
       "id": "U+542C",
@@ -241,7 +267,8 @@
       "familyId": "bocca",
       "meanings": [
         "ascoltare"
-      ]
+      ],
+      "label": "ascoltare"
     },
     {
       "id": "U+6C34",
@@ -249,7 +276,8 @@
       "familyId": "acqua",
       "meanings": [
         "acqua"
-      ]
+      ],
+      "label": "acqua"
     },
     {
       "id": "U+6CB3",
@@ -257,7 +285,8 @@
       "familyId": "acqua",
       "meanings": [
         "fiume"
-      ]
+      ],
+      "label": "fiume"
     },
     {
       "id": "U+6D77",
@@ -265,7 +294,8 @@
       "familyId": "acqua",
       "meanings": [
         "mare"
-      ]
+      ],
+      "label": "mare"
     },
     {
       "id": "U+6E56",
@@ -273,7 +303,8 @@
       "familyId": "acqua",
       "meanings": [
         "lago"
-      ]
+      ],
+      "label": "lago"
     },
     {
       "id": "U+6D0B",
@@ -281,7 +312,8 @@
       "familyId": "acqua",
       "meanings": [
         "oceano"
-      ]
+      ],
+      "label": "oceano"
     },
     {
       "id": "U+6D17",
@@ -289,7 +321,8 @@
       "familyId": "acqua",
       "meanings": [
         "lavare"
-      ]
+      ],
+      "label": "lavare"
     },
     {
       "id": "U+6E05",
@@ -298,7 +331,8 @@
       "meanings": [
         "chiaro",
         "pulito"
-      ]
+      ],
+      "label": "limpido"
     },
     {
       "id": "U+6D3B",
@@ -307,7 +341,8 @@
       "meanings": [
         "vivere",
         "vivo"
-      ]
+      ],
+      "label": "vivo"
     },
     {
       "id": "U+9152",
@@ -316,7 +351,8 @@
       "meanings": [
         "alcol",
         "vino"
-      ]
+      ],
+      "label": "vino"
     },
     {
       "id": "U+6CA1",
@@ -325,7 +361,8 @@
       "meanings": [
         "non avere",
         "non esserci"
-      ]
+      ],
+      "label": "non avere"
     },
     {
       "id": "U+6728",
@@ -334,7 +371,8 @@
       "meanings": [
         "albero",
         "legno"
-      ]
+      ],
+      "label": "legno"
     },
     {
       "id": "U+6797",
@@ -342,7 +380,8 @@
       "familyId": "legno",
       "meanings": [
         "bosco"
-      ]
+      ],
+      "label": "bosco"
     },
     {
       "id": "U+68EE",
@@ -350,7 +389,8 @@
       "familyId": "legno",
       "meanings": [
         "foresta"
-      ]
+      ],
+      "label": "foresta"
     },
     {
       "id": "U+6811",
@@ -358,7 +398,8 @@
       "familyId": "legno",
       "meanings": [
         "albero"
-      ]
+      ],
+      "label": "albero"
     },
     {
       "id": "U+6751",
@@ -366,7 +407,8 @@
       "familyId": "legno",
       "meanings": [
         "villaggio"
-      ]
+      ],
+      "label": "villaggio"
     },
     {
       "id": "U+6821",
@@ -374,7 +416,8 @@
       "familyId": "legno",
       "meanings": [
         "scuola"
-      ]
+      ],
+      "label": "scuola"
     },
     {
       "id": "U+684C",
@@ -382,7 +425,8 @@
       "familyId": "legno",
       "meanings": [
         "tavolo"
-      ]
+      ],
+      "label": "tavolo"
     },
     {
       "id": "U+6905",
@@ -390,7 +434,8 @@
       "familyId": "legno",
       "meanings": [
         "sedia"
-      ]
+      ],
+      "label": "sedia"
     },
     {
       "id": "U+672C",
@@ -399,7 +444,9 @@
       "meanings": [
         "libro",
         "contatore"
-      ]
+      ],
+      "label": "origine",
+      "example": "本来 — in origine"
     },
     {
       "id": "U+673A",
@@ -407,7 +454,9 @@
       "familyId": "legno",
       "meanings": [
         "macchina"
-      ]
+      ],
+      "label": "macchinario",
+      "example": "机器 — macchina"
     },
     {
       "id": "U+5973",
@@ -416,7 +465,8 @@
       "meanings": [
         "donna",
         "femmina"
-      ]
+      ],
+      "label": "donna"
     },
     {
       "id": "U+597D",
@@ -425,7 +475,8 @@
       "meanings": [
         "buono",
         "bene"
-      ]
+      ],
+      "label": "buono"
     },
     {
       "id": "U+5988",
@@ -433,7 +484,8 @@
       "familyId": "famiglia",
       "meanings": [
         "mamma"
-      ]
+      ],
+      "label": "mamma"
     },
     {
       "id": "U+59D0",
@@ -441,7 +493,8 @@
       "familyId": "famiglia",
       "meanings": [
         "sorella maggiore"
-      ]
+      ],
+      "label": "sorella maggiore"
     },
     {
       "id": "U+59B9",
@@ -449,7 +502,8 @@
       "familyId": "famiglia",
       "meanings": [
         "sorella minore"
-      ]
+      ],
+      "label": "sorella minore"
     },
     {
       "id": "U+5979",
@@ -457,7 +511,8 @@
       "familyId": "famiglia",
       "meanings": [
         "lei"
-      ]
+      ],
+      "label": "lei"
     },
     {
       "id": "U+59D3",
@@ -465,7 +520,8 @@
       "familyId": "famiglia",
       "meanings": [
         "cognome"
-      ]
+      ],
+      "label": "cognome"
     },
     {
       "id": "U+5976",
@@ -474,7 +530,9 @@
       "meanings": [
         "latte",
         "nonna"
-      ]
+      ],
+      "label": "latte",
+      "example": "牛奶 — latte di mucca"
     },
     {
       "id": "U+5A03",
@@ -483,7 +541,8 @@
       "meanings": [
         "bambina",
         "bambola"
-      ]
+      ],
+      "label": "bambola"
     },
     {
       "id": "U+5A5A",
@@ -491,7 +550,8 @@
       "familyId": "famiglia",
       "meanings": [
         "matrimonio"
-      ]
+      ],
+      "label": "matrimonio"
     },
     {
       "id": "U+624B",
@@ -499,7 +559,8 @@
       "familyId": "mani",
       "meanings": [
         "mano"
-      ]
+      ],
+      "label": "mano"
     },
     {
       "id": "U+6253",
@@ -508,7 +569,8 @@
       "meanings": [
         "colpire",
         "fare"
-      ]
+      ],
+      "label": "colpire"
     },
     {
       "id": "U+627E",
@@ -516,7 +578,8 @@
       "familyId": "mani",
       "meanings": [
         "cercare"
-      ]
+      ],
+      "label": "cercare"
     },
     {
       "id": "U+628A",
@@ -525,7 +588,9 @@
       "meanings": [
         "tenere",
         "manico"
-      ]
+      ],
+      "label": "manico",
+      "example": "门把 — maniglia della porta"
     },
     {
       "id": "U+62C9",
@@ -533,7 +598,8 @@
       "familyId": "mani",
       "meanings": [
         "tirare"
-      ]
+      ],
+      "label": "tirare"
     },
     {
       "id": "U+63A8",
@@ -541,7 +607,8 @@
       "familyId": "mani",
       "meanings": [
         "spingere"
-      ]
+      ],
+      "label": "spingere"
     },
     {
       "id": "U+62FF",
@@ -549,7 +616,8 @@
       "familyId": "mani",
       "meanings": [
         "prendere"
-      ]
+      ],
+      "label": "prendere in mano"
     },
     {
       "id": "U+63D0",
@@ -557,7 +625,8 @@
       "familyId": "mani",
       "meanings": [
         "sollevare"
-      ]
+      ],
+      "label": "sollevare"
     },
     {
       "id": "U+62CD",
@@ -566,7 +635,9 @@
       "meanings": [
         "battere",
         "scattare"
-      ]
+      ],
+      "label": "scattare una foto",
+      "example": "拍照 — scattare una foto"
     },
     {
       "id": "U+6307",
@@ -575,7 +646,8 @@
       "meanings": [
         "indicare",
         "dito"
-      ]
+      ],
+      "label": "dito"
     },
     {
       "id": "U+65E5",
@@ -584,7 +656,8 @@
       "meanings": [
         "sole",
         "giorno"
-      ]
+      ],
+      "label": "sole"
     },
     {
       "id": "U+660E",
@@ -593,7 +666,9 @@
       "meanings": [
         "luminoso",
         "domani"
-      ]
+      ],
+      "label": "luminoso",
+      "example": "明亮 — luminoso"
     },
     {
       "id": "U+65E9",
@@ -602,7 +677,8 @@
       "meanings": [
         "presto",
         "mattina"
-      ]
+      ],
+      "label": "mattina"
     },
     {
       "id": "U+665A",
@@ -611,7 +687,8 @@
       "meanings": [
         "tardi",
         "sera"
-      ]
+      ],
+      "label": "sera"
     },
     {
       "id": "U+65F6",
@@ -620,7 +697,8 @@
       "meanings": [
         "ora",
         "tempo"
-      ]
+      ],
+      "label": "ora"
     },
     {
       "id": "U+6674",
@@ -628,7 +706,8 @@
       "familyId": "sole",
       "meanings": [
         "sereno"
-      ]
+      ],
+      "label": "cielo sereno"
     },
     {
       "id": "U+661F",
@@ -636,7 +715,8 @@
       "familyId": "sole",
       "meanings": [
         "stella"
-      ]
+      ],
+      "label": "stella"
     },
     {
       "id": "U+6625",
@@ -644,7 +724,8 @@
       "familyId": "sole",
       "meanings": [
         "primavera"
-      ]
+      ],
+      "label": "primavera"
     },
     {
       "id": "U+6628",
@@ -652,7 +733,8 @@
       "familyId": "sole",
       "meanings": [
         "ieri"
-      ]
+      ],
+      "label": "ieri"
     },
     {
       "id": "U+662F",
@@ -661,7 +743,8 @@
       "meanings": [
         "essere",
         "sì"
-      ]
+      ],
+      "label": "essere"
     },
     {
       "id": "U+82B1",
@@ -669,7 +752,8 @@
       "familyId": "piante",
       "meanings": [
         "fiore"
-      ]
+      ],
+      "label": "fiore"
     },
     {
       "id": "U+8349",
@@ -677,7 +761,8 @@
       "familyId": "piante",
       "meanings": [
         "erba"
-      ]
+      ],
+      "label": "erba"
     },
     {
       "id": "U+8336",
@@ -685,7 +770,8 @@
       "familyId": "piante",
       "meanings": [
         "tè"
-      ]
+      ],
+      "label": "tè"
     },
     {
       "id": "U+83DC",
@@ -694,7 +780,8 @@
       "meanings": [
         "verdura",
         "piatto"
-      ]
+      ],
+      "label": "verdura"
     },
     {
       "id": "U+836F",
@@ -702,7 +789,8 @@
       "familyId": "piante",
       "meanings": [
         "medicina"
-      ]
+      ],
+      "label": "medicina"
     },
     {
       "id": "U+82F1",
@@ -711,7 +799,9 @@
       "meanings": [
         "fiore",
         "inglese"
-      ]
+      ],
+      "label": "inglese",
+      "example": "英语 — lingua inglese"
     },
     {
       "id": "U+84DD",
@@ -719,7 +809,8 @@
       "familyId": "piante",
       "meanings": [
         "blu"
-      ]
+      ],
+      "label": "blu"
     },
     {
       "id": "U+83B2",
@@ -727,7 +818,8 @@
       "familyId": "piante",
       "meanings": [
         "loto"
-      ]
+      ],
+      "label": "loto"
     },
     {
       "id": "U+82E6",
@@ -735,7 +827,8 @@
       "familyId": "piante",
       "meanings": [
         "amaro"
-      ]
+      ],
+      "label": "amaro"
     },
     {
       "id": "U+82BD",
@@ -743,7 +836,8 @@
       "familyId": "piante",
       "meanings": [
         "germoglio"
-      ]
+      ],
+      "label": "germoglio"
     },
     {
       "id": "U+5FC3",
@@ -752,7 +846,8 @@
       "meanings": [
         "cuore",
         "mente"
-      ]
+      ],
+      "label": "cuore"
     },
     {
       "id": "U+60F3",
@@ -761,7 +856,9 @@
       "meanings": [
         "pensare",
         "desiderare"
-      ]
+      ],
+      "label": "desiderare",
+      "example": "我想去。 — Voglio andare."
     },
     {
       "id": "U+601D",
@@ -769,7 +866,9 @@
       "familyId": "cuore",
       "meanings": [
         "pensare"
-      ]
+      ],
+      "label": "pensare",
+      "example": "思考 — pensare"
     },
     {
       "id": "U+5FEB",
@@ -778,7 +877,8 @@
       "meanings": [
         "veloce",
         "contento"
-      ]
+      ],
+      "label": "veloce"
     },
     {
       "id": "U+5FD9",
@@ -786,7 +886,8 @@
       "familyId": "cuore",
       "meanings": [
         "occupato"
-      ]
+      ],
+      "label": "indaffarato"
     },
     {
       "id": "U+6015",
@@ -794,7 +895,8 @@
       "familyId": "cuore",
       "meanings": [
         "avere paura"
-      ]
+      ],
+      "label": "avere paura"
     },
     {
       "id": "U+7231",
@@ -803,7 +905,8 @@
       "meanings": [
         "amare",
         "amore"
-      ]
+      ],
+      "label": "amare"
     },
     {
       "id": "U+60C5",
@@ -811,7 +914,8 @@
       "familyId": "cuore",
       "meanings": [
         "sentimento"
-      ]
+      ],
+      "label": "sentimento"
     },
     {
       "id": "U+5FD8",
@@ -819,7 +923,8 @@
       "familyId": "cuore",
       "meanings": [
         "dimenticare"
-      ]
+      ],
+      "label": "dimenticare"
     },
     {
       "id": "U+61C2",
@@ -827,7 +932,8 @@
       "familyId": "cuore",
       "meanings": [
         "capire"
-      ]
+      ],
+      "label": "capire"
     },
     {
       "id": "U+5BB6",
@@ -836,7 +942,8 @@
       "meanings": [
         "casa",
         "famiglia"
-      ]
+      ],
+      "label": "casa"
     },
     {
       "id": "U+5B89",
@@ -845,7 +952,8 @@
       "meanings": [
         "tranquillo",
         "sicuro"
-      ]
+      ],
+      "label": "tranquillo"
     },
     {
       "id": "U+5B57",
@@ -854,7 +962,8 @@
       "meanings": [
         "carattere",
         "parola"
-      ]
+      ],
+      "label": "carattere scritto"
     },
     {
       "id": "U+5BA4",
@@ -862,7 +971,8 @@
       "familyId": "riparo",
       "meanings": [
         "stanza"
-      ]
+      ],
+      "label": "stanza"
     },
     {
       "id": "U+5B9D",
@@ -870,7 +980,8 @@
       "familyId": "riparo",
       "meanings": [
         "tesoro"
-      ]
+      ],
+      "label": "tesoro"
     },
     {
       "id": "U+5BA2",
@@ -879,7 +990,8 @@
       "meanings": [
         "ospite",
         "cliente"
-      ]
+      ],
+      "label": "ospite"
     },
     {
       "id": "U+5B83",
@@ -888,7 +1000,9 @@
       "meanings": [
         "esso",
         "essa"
-      ]
+      ],
+      "label": "per cose e animali",
+      "example": "它是小猫。 — È un gattino."
     },
     {
       "id": "U+5B9A",
@@ -897,7 +1011,8 @@
       "meanings": [
         "decidere",
         "fissare"
-      ]
+      ],
+      "label": "decidere"
     },
     {
       "id": "U+5B8C",
@@ -906,7 +1021,8 @@
       "meanings": [
         "finire",
         "completo"
-      ]
+      ],
+      "label": "finire"
     },
     {
       "id": "U+5B9E",
@@ -915,7 +1031,35 @@
       "meanings": [
         "reale",
         "concreto"
-      ]
+      ],
+      "label": "vero"
     }
+  ],
+  "avoidTogether": [
+    "吗呢",
+    "问呢",
+    "问吗",
+    "海洋",
+    "水河",
+    "木树",
+    "林森",
+    "想思",
+    "打拍",
+    "把拿",
+    "信字",
+    "他它",
+    "她它",
+    "住活",
+    "女她",
+    "清晴",
+    "花英",
+    "明晴",
+    "明清",
+    "打作",
+    "爱好",
+    "心情",
+    "家室",
+    "花莲",
+    "日明"
   ]
 }

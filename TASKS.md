@@ -23,3 +23,7 @@ Codex su `codex/hanzi-pages` ha completato HM-02. HM-04 e HM-05 includono un pro
 Codex · Memory con caratteri identici e due quiz.
 
 Verificati build, test e partite in Chromium. Prossimo passo HM-03.
+
+## HM-09 · Fatto su codex/memory-plus
+Codex · Revisione didattica HM-03, quiz e Memory Plus.
+Verificati sette test, build e quattro modalità in Chromium. Restano schema, Unihan e revisione dei radicali per HM-03.

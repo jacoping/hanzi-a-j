@@ -1,7 +1,9 @@
+import data from "../content/collections/primi-100.json" with { type: "json" };
 export type Entry = {
   id: string;
   glyph: string;
-  meanings: string[];
+  label: string;
+  example?: string;
   familyId: string;
 };
 export function shuffle<T>(input: T[]) {
@@ -12,29 +14,38 @@ export function shuffle<T>(input: T[]) {
   }
   return a;
 }
+export function compatible(a: Entry, b: Entry) {
+  return (
+    a.id !== b.id &&
+    a.label !== b.label &&
+    !data.avoidTogether.some(
+      (pair) => pair.includes(a.glyph) && pair.includes(b.glyph),
+    )
+  );
+}
 export function choose(pool: Entry[], count: number) {
-  const seen = new Set<string>();
-  return shuffle(pool)
-    .filter((e) => {
-      if (seen.has(e.meanings[0])) return false;
-      seen.add(e.meanings[0]);
-      return true;
-    })
-    .slice(0, count);
+  const result: Entry[] = [];
+  for (const e of shuffle(pool)) {
+    if (result.every((other) => compatible(e, other))) result.push(e);
+    if (result.length === count) break;
+  }
+  return result;
 }
-export function deal(entries: Entry[]) {
-  return shuffle([...entries, ...entries]);
+export function deal(entries: Entry[], plus = false) {
+  return shuffle(
+    entries.flatMap((entry) => [
+      { entry, word: false },
+      { entry, word: plus },
+    ]),
+  );
 }
-
 export const questionCount = 10;
 export const optionCount = 6;
 export function questions(pool: Entry[]) {
   return shuffle(pool)
     .slice(0, questionCount)
     .map((answer) => {
-      const alternatives = pool.filter(
-        (e) => !e.meanings.some((m) => answer.meanings.includes(m)),
-      );
+      const alternatives = pool.filter((e) => compatible(e, answer));
       const options = shuffle([
         answer,
         ...choose(alternatives, optionCount - 1),
