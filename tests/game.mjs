@@ -94,3 +94,28 @@ test("esclusioni simmetriche e mazzi sufficienti anche nel caso peggiore", () =>
     }
   }
 });
+import parts from "../content/parts.json" with { type: "json" };
+import { readFileSync } from "node:fs";
+test("schede per tutte le forme composte, con gruppi di tratti non vuoti", () => {
+  assert.equal(Object.keys(parts).length, 92);
+  for (const { glyph } of data.entries) {
+    const entry = parts[glyph];
+    if ("人口水木女手日心".includes(glyph)) {
+      assert.equal(entry, undefined);
+      continue;
+    }
+    const { strokes } = JSON.parse(
+      readFileSync(
+        new URL("../content/strokes/" + glyph + ".json", import.meta.url),
+      ),
+    );
+    assert(entry.text.length > 20);
+    assert(
+      entry.sizes.length >= 1 &&
+        entry.sizes.every((n) => Number.isInteger(n) && n > 0),
+    );
+    assert(entry.sizes.reduce((a, b) => a + b) < strokes.length);
+  }
+  assert.deepEqual(parts["代"].sizes, [2]);
+  assert.match(parts["代"].text, /亻.*弋/);
+});

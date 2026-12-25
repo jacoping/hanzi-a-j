@@ -1,3 +1,4 @@
+import { Composition } from "./Composition";
 import { useState } from "react";
 import { ArrowLeft, Check, X } from "lucide-react";
 import { questions, type Entry } from "./game.ts";
@@ -118,14 +119,6 @@ export function Quiz({
                   {revealed ? "Soluzione" : "Esatto!"} ·{" "}
                   <span lang="zh-Hans">{current.answer.glyph}</span> —{" "}
                   {current.answer.label}
-                  {current.answer.example && (
-                    <div className="example">
-                      <span lang="zh-Hans">
-                        {current.answer.example.split(" — ")[0]}
-                      </span>{" "}
-                      — {current.answer.example.split(" — ")[1]}
-                    </div>
-                  )}
                 </>
               ) : tried.length ? (
                 "Riprova! Restano " +
@@ -135,6 +128,9 @@ export function Quiz({
                 "Scegli una risposta."
               )}
             </div>
+            {character && solved && (
+              <Composition glyph={current.answer.glyph} />
+            )}
             {solved ? (
               <button className="primary" onClick={next}>
                 {index + 1 === round.length

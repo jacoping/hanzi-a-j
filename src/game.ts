@@ -3,7 +3,6 @@ export type Entry = {
   id: string;
   glyph: string;
   label: string;
-  example?: string;
   familyId: string;
 };
 export function shuffle<T>(input: T[]) {
