@@ -18,3 +18,8 @@ Per ogni task in corso, annotare sotto: ID, branch o PR, responsabile, blocco e 
 ## Consegna attuale
 
 Codex su `codex/hanzi-pages` ha completato HM-02. HM-04 e HM-05 includono un prototipo sulla sola collezione iniziale. Proseguire con HM-03 prima di consolidare le etichette e introdurre le domande sui radicali. HM-07 richiede verifica del piano e attivazione Pages.
+
+## HM-08 · Fatto su codex/quiz
+Codex · Memory con caratteri identici e due quiz.
+
+Verificati build, test e partite in Chromium. Prossimo passo HM-03.

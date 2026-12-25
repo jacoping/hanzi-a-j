@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import data from "../content/collections/primi-100.json" with { type: "json" };
-import { choose, deal } from "../src/game.ts";
+import { choose, deal, questions } from "../src/game.ts";
 test("100 caratteri unici con famiglia e significato", () => {
   assert.equal(data.entries.length, 100);
   assert.equal(new Set(data.entries.map((e) => e.id)).size, 100);
@@ -25,13 +25,7 @@ test("ogni famiglia offre 4, 6 e 8 coppie distinte", () => {
       const cards = deal(deck);
       assert.equal(cards.length, n * 2);
       for (const e of deck)
-        assert.deepEqual(
-          cards
-            .filter((c) => c.entry === e)
-            .map((c) => c.face)
-            .sort(),
-          [false, true],
-        );
+        assert.equal(cards.filter((c) => c.glyph === e.glyph).length, 2);
     }
 });
 test("吗 e 呢 non compaiono insieme", () => {
@@ -42,4 +36,22 @@ test("吗 e 呢 non compaiono insieme", () => {
     ).length,
     1,
   );
+});
+test("Quiz con 10 domande diverse e 6 opzioni senza risposte doppie", () => {
+  for (const family of data.families) {
+    const pool = data.entries.filter((e) => e.familyId === family.id);
+    const round = questions(pool);
+    assert.equal(new Set(round.map((q) => q.answer)).size, 10);
+    for (const { answer, options } of round) {
+      assert.equal(options.length, 6);
+      assert.equal(new Set(options.map((e) => e.meanings[0])).size, 6);
+      assert.equal(new Set(options.map((e) => e.glyph)).size, 6);
+      assert.deepEqual(
+        options.filter((e) =>
+          e.meanings.some((m) => answer.meanings.includes(m)),
+        ),
+        [answer],
+      );
+    }
+  }
 });
