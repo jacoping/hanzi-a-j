@@ -1,6 +1,6 @@
 # 0001 · Stack iniziale proposto
 
-**Stato:** proposto per l'implementazione.
+**Stato:** scelto. React, TypeScript, Vite e Wrangler sono configurati nello scaffold. Validazione dei contenuti, font incluso e progressi sono nei task successivi.
 
 **Contesto.** Interazioni semplici, dati strutturati, priorità a Safari su iPad, collezioni estendibili e pubblicazione su Cloudflare Workers.
 
