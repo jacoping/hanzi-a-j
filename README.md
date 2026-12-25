@@ -4,7 +4,16 @@ Un gioco web in italiano per riconoscere i caratteri cinesi semplificati e capir
 
 ## Stato
 
-Pianificazione iniziale. La prima collezione contiene 100 voci trascritte dal PDF di partenza. Il gioco, la validazione automatica e la configurazione Cloudflare sono da implementare. Repository del progetto: [jacoping/hanzi-a-j](https://github.com/jacoping/hanzi-a-j). Deploy da configurare dopo il primo build.
+La prima versione giocabile permette di scegliere più famiglie, esplorare 4, 6 o 8 coppie e ripassare gli errori sul dispositivo. Le etichette usano il primo significato importato. La revisione editoriale è aperta.
+
+## Sviluppo con Node.js 24
+
+```sh
+npm ci
+npm run dev
+```
+
+Esegui `npm test` per dati e mazzi, `npm run build` per TypeScript e build statica, poi `npm run preview` per provarla. Pubblicazione tramite [GitHub Pages](docs/adr/0002-pages.md).
 
 ## Da dove ripartire
 

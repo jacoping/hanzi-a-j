@@ -1,20 +1,20 @@
 # Lavoro da fare
 
-Prossimo passo di sviluppo: HM-02. Il piano iniziale è sul branch `codex/project-foundation`.
+Prossimo passo di sviluppo: HM-03. Il piano iniziale è sul branch `codex/project-foundation`.
 
 | ID | Stato | Dipende da | Risultato atteso |
 | --- | --- | --- | --- |
 | HM-00 | Fatto | | Piano, guida di consegna e 100 voci iniziali nel repository locale |
 | HM-01 | In revisione | | Piano e dati sul branch `codex/project-foundation`, da integrare su `main` |
-| HM-02 | Pronto | | Impostare Vite, React, TypeScript, lockfile e configurazione Wrangler per asset statici |
+| HM-02 | Fatto (codex/hanzi-pages) | | Impostare Vite, React, TypeScript, lockfile e GitHub Pages per asset statici |
 | HM-03 | Pronto | | Rivedere significati, casi ambigui e classificazioni. Archiviare fonte e versione Unihan. Aggiungere schema e validazione delle collezioni |
-| HM-04 | Pianificato | HM-02, HM-03 | Scelta della collezione e delle famiglie, esplorazione e Memory fino al riepilogo. Nessuna coppia ambigua nella stessa partita |
-| HM-05 | Pianificato | HM-04 | Schede dei radicali con esempi verificati, prova di riconoscimento e ripasso delle coppie difficili |
+| HM-04 | Prototipo | HM-02, HM-03 | Scelta della collezione e delle famiglie, esplorazione e Memory fino al riepilogo. Nessuna coppia ambigua nella stessa partita |
+| HM-05 | Ripasso parziale | HM-04 | Schede dei radicali con esempi verificati, prova di riconoscimento e ripasso delle coppie difficili |
 | HM-06 | Pianificato | HM-05 | Verifica del flusso su Safari iPad, telefono e tastiera. Verifica una seconda collezione di prova tramite i soli dati |
-| HM-07 | Pianificato | HM-01, HM-06 | Collegare Workers Builds, completare il primo deploy e registrare URL e commit |
+| HM-07 | Pianificato | HM-01, HM-06 | Attivare Pages, completare il primo deploy e registrare URL e commit |
 
 Per ogni task in corso, annotare sotto: ID, branch o PR, responsabile, blocco e prossimo passo. Alla chiusura, indicare in CHANGELOG evidenze e limiti.
 
 ## Consegna attuale
 
-Il remoto è jacoping/hanzi-a-j. La configurazione tecnica è proposta e va consolidata con il primo scaffold.
+Codex su `codex/hanzi-pages` ha completato HM-02. HM-04 e HM-05 includono un prototipo sulla sola collezione iniziale. Proseguire con HM-03 prima di consolidare le etichette e introdurre le domande sui radicali. HM-07 richiede verifica del piano e attivazione Pages.
