@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" fill="none">
+<circle cx="371" cy="93" r="66" fill="#ff8060"/>
+<g stroke="#fff9e6" stroke-linecap="round" stroke-width="6"><path d="M238 65h92m-52-10h36m104 40h93m-77 10h34M140 123h95"/></g>
+<path fill="#bdd8cc" d="M0 220Q92 190 153 148T260 134L303 100Q318 87 349 124T440 142L600 43V220"/>
+<path fill="#80b9ac" d="M70 220Q182 197 221 160T294 143Q351 185 398 138T510 143L600 95V220"/>
+<path fill="#42998f" d="M133 220Q224 159 280 178T398 170Q499 115 600 84V220"/>
+<g fill="#174e50"><path id="roof" d="M483 50Q485 72 520 78L512 83H454L446 78Q480 72 483 50Z"/>
+<path d="M464 82h38v65h-38zM482 37h2v23h-2"/>
+<use href="#roof" transform="translate(-96.6 9) scale(1.2)"/><use href="#roof" transform="translate(-193.2 18) scale(1.4)"/>
+<path d="M270 220Q330 207 386 169T487 139Q540 150 600 107V220"/>
+<defs><path id="pine" d="M0 0l-10 23h5l-11 17h8l-14 20h44L8 40h8L5 23h5Z"/></defs>
+<use href="#pine" x="540" y="88"/><use href="#pine" x="565" y="70"/><use href="#pine" x="587" y="84"/><use href="#pine" x="420" y="124"/>
+</g>
+<path stroke="#ffda91" stroke-width="8" stroke-dasharray="4 6" d="M471 91h28m-28 24h28m-28 24h28"/>
+<path stroke="#20474b" stroke-width="3" stroke-linecap="round" d="M193 75q9-2 14 6 4-10 15-10m4-26q10 0 14 6 6-10 17-9m-11 46q6 0 10 5 2-6 10-7"/>
+<path fill="#103f46" d="M372 220Q517 201 600 152V220"/>
+</svg>
