@@ -118,14 +118,6 @@ export function Quiz({
                   {revealed ? "Soluzione" : "Esatto!"} ·{" "}
                   <span lang="zh-Hans">{current.answer.glyph}</span> —{" "}
                   {current.answer.label}
-                  {current.answer.example && (
-                    <div className="example">
-                      <span lang="zh-Hans">
-                        {current.answer.example.split(" — ")[0]}
-                      </span>{" "}
-                      — {current.answer.example.split(" — ")[1]}
-                    </div>
-                  )}
                 </>
               ) : tried.length ? (
                 "Riprova! Restano " +
@@ -135,6 +127,20 @@ export function Quiz({
                 "Scegli una risposta."
               )}
             </div>
+            {solved && current.answer.example && (
+              <details className="example" key={current.answer.id}>
+                <summary>
+                  Come si usa <span lang="zh-Hans">{current.answer.glyph}</span>
+                  ?
+                </summary>
+                <div>
+                  <span lang="zh-Hans">
+                    {current.answer.example.split(" — ")[0]}
+                  </span>{" "}
+                  vuol dire «{current.answer.example.split(" — ")[1]}».
+                </div>
+              </details>
+            )}
             {solved ? (
               <button className="primary" onClick={next}>
                 {index + 1 === round.length

@@ -112,10 +112,10 @@
       "glyph": "们",
       "familyId": "persone",
       "meanings": [
-        "da «io» a «noi»"
+        "indica più persone"
       ],
-      "label": "da «io» a «noi»",
-      "example": "我们 — noi"
+      "label": "indica più persone",
+      "example": "朋友们 — amici"
     },
     {
       "id": "U+4F11",
@@ -163,7 +163,7 @@
         "lettera",
         "fiducia"
       ],
-      "label": "lettera da spedire"
+      "label": "lettera (da spedire)"
     },
     {
       "id": "U+4EE3",

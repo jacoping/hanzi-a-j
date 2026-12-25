@@ -1,5 +1,9 @@
 # Registro del progetto
 
+## HM-10 · codex/esempi
+
+- Aggiornate le etichette di 们 e 信. Gli esempi sono facoltativi dopo la risposta. Verificati otto test, build e dieci domande in Chromium a 320 px.
+
 ## HM-09 · codex/memory-plus
 
 - Riviste le 100 etichette con esempi ed esclusioni. Aggiunto Memory Plus e separati gli stili del logo da quelli del quiz.

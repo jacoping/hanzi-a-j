@@ -512,3 +512,14 @@ main > h2 {
     font-size: 16px;
   }
 }
+.example summary {
+  cursor: pointer;
+  padding: 10px;
+  min-height: 48px;
+  color: #11665a;
+  background: #e5f6ef;
+  border-radius: 12px;
+}
+.example div {
+  padding: 10px;
+}

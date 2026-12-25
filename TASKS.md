@@ -27,3 +27,7 @@ Verificati build, test e partite in Chromium. Prossimo passo HM-03.
 ## HM-09 · Fatto su codex/memory-plus
 Codex · Revisione didattica HM-03, quiz e Memory Plus.
 Verificati sette test, build e quattro modalità in Chromium. Restano schema, Unihan e revisione dei radicali per HM-03.
+
+## HM-10 · Fatto su codex/esempi
+Codex · Chiarire 们, 信 ed esempi dei quiz.
+Otto test e build superati. Verificato il Quiz significato in Chromium. Segue HM-03.

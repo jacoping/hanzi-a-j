@@ -94,3 +94,11 @@ test("esclusioni simmetriche e mazzi sufficienti anche nel caso peggiore", () =>
     }
   }
 });
+test("gli esempi contengono il carattere e la traduzione", () => {
+  for (const e of data.entries.filter((e) => e.example)) {
+    const parts = e.example.split(" — ");
+    assert.equal(parts.length, 2);
+    assert(parts[0].includes(e.glyph));
+    assert(parts[1].trim());
+  }
+});
