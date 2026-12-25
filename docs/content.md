@@ -12,3 +12,11 @@ Ogni collezione ha identificativo stabile, titolo, versione dello schema e famig
 - Introdurre domande sui radicali solo per esempi validati con indicazione esplicita del componente e della posizione. Se in futuro servono dati sui tratti, valutare Hanzi Writer e la licenza dei dati prima di incorporarli.
 
 Gli ID non cambiano al cambiare delle traduzioni. Usare iterazione per punto di codice a partire da Unicode e `Intl.Segmenter` quando occorre segmentare stringhe in grafemi. Evitare indici basati sulle unità UTF-16. Marcare i caratteri in pagina con `lang="zh-Hans"`.
+
+## Revisione didattica HM-09
+
+Per ciascuna delle 100 voci il campo `label` indica una sola associazione per il gioco. I significati importati in `meanings` restano materiale di lavoro, con le quattro spiegazioni grammaticali sostituite da esempi o usi. ID, caratteri e famiglie restano invariati. Per le voci più difficili il quiz mostra anche `example` dopo la risposta, nel formato cinese — italiano.
+
+La revisione confronta i significati con [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cedict), consultato tramite [cedict 1.45.0](https://www.npmjs.com/package/cedict/v/1.45.0) ([licenza dei dati](https://creativecommons.org/licenses/by-sa/3.0/)). Le formulazioni italiane sono scelte didattiche. Per esempio 本 richiama l’origine, 英 la lingua inglese, 奶 il latte e 明 la luminosità. 呢 si impara attraverso 你呢？ («E tu?»), 吗 attraverso una domanda a cui si può rispondere sì o no. Queste associazioni dipendono dal contesto.
+
+`avoidTogether` contiene coppie di caratteri che non devono apparire insieme fra le sei opzioni o nello stesso mazzo. Copre sinonimi, altri significati plausibili e associazioni vicine, per esempio 林 e 森, 海 e 洋, 木 e 树, 想 e 思. Quando si aggiunge una coppia verificare che ogni famiglia permetta ancora otto coppie giocabili. La classificazione dei radicali resta separata.

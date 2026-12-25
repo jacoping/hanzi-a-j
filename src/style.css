@@ -14,7 +14,7 @@ main {
   margin: auto;
 }
 header,
-strong,
+header strong,
 button,
 h2,
 b,
@@ -26,7 +26,7 @@ b,
 header {
   padding: 21px 0;
 }
-strong {
+header strong {
   margin-right: auto;
   font-size: 25px;
   font-weight: 950;
@@ -37,7 +37,7 @@ strong {
     400 29px "Noto Sans SC",
     sans-serif;
 }
-strong span,
+header strong span,
 .families span,
 i {
   display: grid;
@@ -315,11 +315,11 @@ main > h2 {
     gap: 4px;
     padding: 14px 0;
   }
-  strong {
+  header strong {
     font-size: 18px;
     gap: 5px;
   }
-  strong span {
+  header strong span {
     width: 33px;
     height: 35px;
     font-size: 22px;
@@ -463,5 +463,52 @@ main > h2 {
   }
   .board .done {
     padding-top: 20px;
+  }
+}
+.modes {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.board .ready {
+  background: white;
+}
+.board .picked {
+  background: #ffedb9;
+  border-color: #94520a;
+  outline: 3px solid #94520a;
+  outline-offset: -6px;
+}
+.board .mismatch {
+  background: #ffe5d9;
+  border: 3px dashed #9f351c;
+}
+.hint {
+  text-align: center;
+}
+.quiz strong span {
+  line-height: 1.35;
+  letter-spacing: normal;
+  color: #116e64;
+}
+.quiz strong {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.example {
+  font-size: 16px;
+  margin-top: 8px;
+}
+.example span {
+  font-size: 22px;
+}
+.options button:disabled {
+  padding-top: 22px;
+}
+@media (max-width: 520px) {
+  .options button,
+  .modes button {
+    font-size: 15px;
+  }
+  .board button {
+    font-size: 16px;
   }
 }

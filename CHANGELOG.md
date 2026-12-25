@@ -1,5 +1,10 @@
 # Registro del progetto
 
+## HM-09 · codex/memory-plus
+
+- Riviste le 100 etichette con esempi ed esclusioni. Aggiunto Memory Plus e separati gli stili del logo da quelli del quiz.
+- Superati sette test Node e build. In Chromium completate le quattro modalità e verificato il carattere della domanda a 320, 390, 768 e 1024 px. Resta la prova su iPad fisico.
+
 ## HM-08 · codex/quiz
 
 - Memory con traduzione solo dopo un abbinamento riuscito. Aggiunti Quiz carattere e Quiz significato con riepilogo.

@@ -51,7 +51,7 @@ export function Quiz({
                   {missed.map((e) => (
                     <div key={e.id}>
                       <span lang="zh-Hans">{e.glyph}</span>
-                      {e.meanings[0]}
+                      {e.label}
                     </div>
                   ))}
                 </div>
@@ -75,10 +75,12 @@ export function Quiz({
               {round.length}
             </b>
             <h2 aria-live="polite">
-              {character ? "Quale carattere significa" : "Cosa significa"}{" "}
+              {character
+                ? "Quale carattere abbini a"
+                : "Quale significato abbini a"}{" "}
               <strong>
                 {character ? (
-                  current.answer.meanings[0]
+                  current.answer.label
                 ) : (
                   <span lang="zh-Hans">{current.answer.glyph}</span>
                 )}
@@ -99,7 +101,7 @@ export function Quiz({
                     {character ? (
                       <span lang="zh-Hans">{e.glyph}</span>
                     ) : (
-                      e.meanings[0]
+                      e.label
                     )}
                     {correct ? (
                       <Check aria-label="Corretta" />
@@ -115,7 +117,15 @@ export function Quiz({
                 <>
                   {revealed ? "Soluzione" : "Esatto!"} ·{" "}
                   <span lang="zh-Hans">{current.answer.glyph}</span> —{" "}
-                  {current.answer.meanings[0]}
+                  {current.answer.label}
+                  {current.answer.example && (
+                    <div className="example">
+                      <span lang="zh-Hans">
+                        {current.answer.example.split(" — ")[0]}
+                      </span>{" "}
+                      — {current.answer.example.split(" — ")[1]}
+                    </div>
+                  )}
                 </>
               ) : tried.length ? (
                 "Riprova! Restano " +
